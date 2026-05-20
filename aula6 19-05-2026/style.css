@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Diplomata&family=Oswald:wght@200..700&display=swap');
+
+/* body{
+    background-color: black;
+}
+h1{
+    color: red;
+}
+
+#titulo{
+    color: green;
+}
+
+.titulo2{
+    color: yellow;
+} */
+
+#paragrafo{
+    
+    color: rgb(32, 32, 32);
+    font-size: 25px;
+    word-spacing: 15px;
+    letter-spacing: 5px;
+    text-decoration: underline;
+    font-family: "Oswald", sans-serif;
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+div{
+    width: 100vw;
+    height: 15vh;
+    background-color: rgb(194, 0, 0);
+}
+input{
+    margin-top: 5vh;
+    margin-left: 42vw;
+    height: 6vh;
+    width: 20vw;
+    border-radius: 20px;
+    padding-left: 15px;
+
+    border: none;
+}
